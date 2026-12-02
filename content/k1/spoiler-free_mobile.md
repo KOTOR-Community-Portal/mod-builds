@@ -1465,11 +1465,6 @@ Some information has been censored to prevent spoilers.
 
 **Installation Method:** TSLPatcher
 
-:::warning
-Known Bugs
-:   For reasons which are currently entirely unknown to us, this mod seems to cause crashes on iOS. We have isolated it to the model, but have no idea why it's happening. Be warned, you may want to avoid this mod if on iOS!
-:::
-
 ### Twisted Rancor Trio Fix
 
 **Name:** [Movie-Style Holograms for the Twisted Rancor Trio](https://deadlystream.com/files/file/1736-movie-style-holograms-for-twisted-rancor-trio-puzzle/)
