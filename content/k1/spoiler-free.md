@@ -2692,11 +2692,6 @@ Installation Instructions
 
 **Installation Method:** TSLPatcher
 
-:::warning
-Known Bugs
-:   For reasons which are currently entirely unknown to us, this mod seems to cause crashes on MacOS, and possibly also Linux. We have isolated it to the model, but have no idea why it's happening. Be warned, you may want to avoid this mod if on either OS!
-:::
-
 ### Twisted Rancor Trio Fix
 
 **Name:** [Movie-Style Holograms for the Twisted Rancor Trio](https://deadlystream.com/files/file/1736-movie-style-holograms-for-twisted-rancor-trio-puzzle/)
