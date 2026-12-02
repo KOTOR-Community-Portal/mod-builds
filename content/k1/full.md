@@ -670,25 +670,6 @@ Installation Instructions
 :   Choose whether to use the slim or original necks; your preference.
 :::
 
-### HD Twi'lek Females
-
-**Name:** [HD Twi'lek Females](http://deadlystream.com/files/file/982-hd-twilek-female/)
-
-**Author:** Dark Hope
-
-**Description:** Adds higher-resolution default clothing, lekku, faces and skin to female twi'lek in the game. Please note that the default screenshots all show a new texture which I don't like and don't use. We use a slightly older mod version without as many head changes.
-
-**Category & Tier:** Graphics Improvement / 2 - Recommended
-
-**Non-English Functionality:** YES
-
-**Installation Method:** Loose-File Mod
-
-:::note
-Download Instructions
-:   Download the 'hd_twilek_female.rar' file, and ignore the other versions.
-:::
-
 ### Thigh-High Boots for Twi'lek
 
 **Name:** [Thigh-High Boots for Twi'lek](http://deadlystream.com/files/file/1087-k1-thigh-high-boots-for-female-twilek-body-modders-resource/)
@@ -706,6 +687,25 @@ Download Instructions
 :::note
 Installation Instructions
 :   Unzip the mod, enter the NPC Replacement folder, and move the six files within (NOT including the optional folder or its contents) to the override.
+:::
+
+### HD Twi'lek Females
+
+**Name:** [HD Twi'lek Females](http://deadlystream.com/files/file/982-hd-twilek-female/)
+
+**Author:** Dark Hope
+
+**Description:** Adds higher-resolution default clothing, lekku, faces and skin to female twi'lek in the game. Please note that the default screenshots all show a new texture which I don't like and don't use. We use a slightly older mod version without as many head changes.
+
+**Category & Tier:** Graphics Improvement / 2 - Recommended
+
+**Non-English Functionality:** YES
+
+**Installation Method:** Loose-File Mod
+
+:::note
+Download Instructions
+:   Download the 'hd_twilek_female.rar' file, and ignore the other versions.
 :::
 
 ### Shaleena/Lashowe Mouth Fix
