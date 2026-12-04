@@ -897,6 +897,34 @@ Installation Instructions
 :   Delete n_commm07.tga and N_CommMD01.tga. Delete N_CommM08.tga, then make a copy of N_CommM0801 and paste it in the same directory. This should create a duplicate file; rename that duplicate file to "N_CommM08.tga" and then move all files to override.
 :::
 
+### JAO
+
+**Name:** [JAO](https://mega.nz/file/gFgmRYpY#NHvG1386L0DqWKPFJ5HHXlH5k5IA20bnFwP8AmTN7mM) and **[Patch](https://mega.nz/file/wM5hwA7Z#tbwFY3_kU2oR_AcKl879tCOlyC_i-cUtqb_HXak3lBU)**
+
+**Author:** Stormie97, Patch by JCarter
+
+**Description:** This mod is an all-in-one appearance and immersion overhaul for a companion. Some information has been censored to prevent spoilers.
+
+**Category & Tier:** Appearance Change, Immersion & Graphics Improvement / 2 - Recommended
+
+**Non-English Functionality:** YES
+
+**Installation Method:** TSLPatcher Mod
+
+### Juhani Cathar Head
+
+**Name:** [Juhani Real Cathar Head](http://deadlystream.com/files/file/702-juhani-real-cathar-head/)
+
+**Author:** Miro42
+
+**Description:** NPC Juhani's head model has always been a disappointing reminder of the limitations of low resolution. This mod makes the best attempt of any I've seen so far to portray her as truly Cathar, without going to extremes or failing to overcome the limitations of her original facial design.
+
+**Category & Tier:** Appearance Change & Graphics Improvement / 2 - Recommended
+
+**Non-English Functionality:** YES
+
+**Installation Method:** Loose-File Mod
+
 ### Korriban: Back in Black
 
 **Name:** [Korriban: Back in Black](https://deadlystream.com/files/file/1293-jcs-korriban-back-in-black-for-k1/)
@@ -932,7 +960,7 @@ Installation Instructions
 
 :::note
 Installation Instructions
-:   When installing, use the screenshots provided to determine which robe style you would like to use. Aesthetically, I strongly recommend the Brown-Red-Blue Alternative.
+:   Use the screenshots provided to determine which robe style you would like to use. Note that the gloveless version is incompatible with JAO and cannot be used alongside that mod. In terms of color, aesthetically, I strongly recommend the Brown-Red-Blue Alternative.
 :::
 
 ### JC's Jedi Tailor
@@ -974,34 +1002,6 @@ Installation Instructions
 Installation Instructions
 :   Only move the files from "Jedi Robes Override".
 :::
-
-### JAO
-
-**Name:** [JAO](https://mega.nz/file/gFgmRYpY#NHvG1386L0DqWKPFJ5HHXlH5k5IA20bnFwP8AmTN7mM) and **[Patch](https://mega.nz/file/wM5hwA7Z#tbwFY3_kU2oR_AcKl879tCOlyC_i-cUtqb_HXak3lBU)**
-
-**Author:** Stormie97, Patch by JCarter
-
-**Description:** This mod is an all-in-one appearance and immersion overhaul for a companion. Some information has been censored to prevent spoilers.
-
-**Category & Tier:** Appearance Change, Immersion & Graphics Improvement / 2 - Recommended
-
-**Non-English Functionality:** YES
-
-**Installation Method:** TSLPatcher Mod
-
-### Juhani Cathar Head
-
-**Name:** [Juhani Real Cathar Head](http://deadlystream.com/files/file/702-juhani-real-cathar-head/)
-
-**Author:** Miro42
-
-**Description:** NPC Juhani's head model has always been a disappointing reminder of the limitations of low resolution. This mod makes the best attempt of any I've seen so far to portray her as truly Cathar, without going to extremes or failing to overcome the limitations of her original facial design.
-
-**Category & Tier:** Appearance Change & Graphics Improvement / 2 - Recommended
-
-**Non-English Functionality:** YES
-
-**Installation Method:** Loose-File Mod
 
 ### Qel-Droma Reskin
 
