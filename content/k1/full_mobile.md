@@ -279,6 +279,39 @@ Installation Instructions
 
 **Installation Method:** Loose-File Mod
 
+### Juhani Appearance Overhaul
+
+**Name:** [Juhani Appearance Overhaul](https://deadlystream.com/files/file/1669-juhani-appearance-overhaul/) and [**Patch**](https://mega.nz/file/wM5hwA7Z#tbwFY3_kU2oR_AcKl879tCOlyC_i-cUtqb_HXak3lBU)
+
+**Author:** Stormie97, Patch by JCarter
+
+**Description:** This mod is an all-in-one overhaul for Juhani, including a new body texture, new unique clothing, and a custom lightsaber for our favorite angry Cathar. Bear in mind we don't use this mod's changes to Juhani's head, instead relying on the below mod.
+
+**Category & Tier:** Appearance Change, Immersion & Graphics Improvement / 2 - Recommended
+
+**Non-English Functionality:** YES
+
+**Installation Method:** TSLPatcher Mod
+
+:::note
+Installation Instructions
+:   Use the Body & Lightsaber version, we will use a different head model. Make sure to install the patch after, it fixes an issue with her lightsaber which can cause it to disappear.
+:::
+
+### Juhani Cathar Head
+
+**Name:** [Juhani Real Cathar Head](http://deadlystream.com/files/file/702-juhani-real-cathar-head/)
+
+**Author:** Miro42
+
+**Description:** Juhani's head model has always been a disappointing reminder of the limitations of low resolution. This mod makes the best attempt of any I've seen so far to portray Juhani as truly Cathar, without going to extremes or failing to overcome the limitations of her original facial design.
+
+**Category & Tier:** Appearance Change & Graphics Improvement / 2 - Recommended
+
+**Non-English Functionality:** YES
+
+**Installation Method:** Loose-File Mod
+
 ### Korriban: Back in Black
 
 **Name:** [Korriban: Back in Black](https://deadlystream.com/files/file/1293-jcs-korriban-back-in-black-for-k1/)
@@ -314,7 +347,7 @@ Installation Instructions
 
 :::note
 Installation Instructions
-:   When installing, use the screenshots provided to determine which robe style you would like to use. Aesthetically, I strongly recommend the Brown-Red-Blue Alternative.
+:   Use the screenshots provided to determine which robe style you would like to use. Note that the gloveless version is incompatible with Juhani Appearance Overhaul and cannot be used alongside that mod. In terms of color, aesthetically, I strongly recommend the Brown-Red-Blue Alternative.
 :::
 
 ### JC's Jedi Tailor
@@ -356,39 +389,6 @@ Installation Instructions
 Installation Instructions
 :   Only move the files from "Jedi Robes Override".
 :::
-
-### Juhani Appearance Overhaul
-
-**Name:** [Juhani Appearance Overhaul](https://deadlystream.com/files/file/1669-juhani-appearance-overhaul/) and [**Patch**](https://mega.nz/file/wM5hwA7Z#tbwFY3_kU2oR_AcKl879tCOlyC_i-cUtqb_HXak3lBU)
-
-**Author:** Stormie97, Patch by JCarter
-
-**Description:** This mod is an all-in-one overhaul for Juhani, including a new body texture, new unique clothing, and a custom lightsaber for our favorite angry Cathar. Bear in mind we don't use this mod's changes to Juhani's head, instead relying on the below mod.
-
-**Category & Tier:** Appearance Change, Immersion & Graphics Improvement / 2 - Recommended
-
-**Non-English Functionality:** YES
-
-**Installation Method:** TSLPatcher Mod
-
-:::note
-Installation Instructions
-:   Use the Body & Lightsaber version, we will use a different head model. Make sure to install the patch after, it fixes an issue with her lightsaber which can cause it to disappear.
-:::
-
-### Juhani Cathar Head
-
-**Name:** [Juhani Real Cathar Head](http://deadlystream.com/files/file/702-juhani-real-cathar-head/)
-
-**Author:** Miro42
-
-**Description:** Juhani's head model has always been a disappointing reminder of the limitations of low resolution. This mod makes the best attempt of any I've seen so far to portray Juhani as truly Cathar, without going to extremes or failing to overcome the limitations of her original facial design.
-
-**Category & Tier:** Appearance Change & Graphics Improvement / 2 - Recommended
-
-**Non-English Functionality:** YES
-
-**Installation Method:** Loose-File Mod
 
 ### Qel-Droma Reskin
 
