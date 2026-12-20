@@ -2598,7 +2598,7 @@ Installation Instructions
 
 ### Bendak Non-Darkside Option
 
-**Name:** [Bendak Bounty Non-Darkside Option](https://drive.google.com/file/d/1NuewBFq390wkZuBkbJzN-mN4sIRlvXGd/view)
+**Name:** [Bendak Bounty Non-Darkside Option](https://mega.nz/file/UN4k0JrQ#iuaAdvf0PejNYLM0MoopOlg5VH7aL1Z02ZzetVhfE7k)
 
 **Author:** Thrak Farelle, edited by A Future Pilot
 
@@ -2609,11 +2609,6 @@ Installation Instructions
 **Non-English Functionality:** NO
 
 **Installation Method:** Loose-File Mod
-
-:::note
-Installation Instructions
-:   This mod is not a file archive unlike all the other mods you've downloaded, just a single pre-extracted file. When you get the file, just put it directly in your Override folder.
-:::
 
 ### Kashyyyk Forcefield Rework
 
