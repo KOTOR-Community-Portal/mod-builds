@@ -2999,7 +2999,7 @@ Installation Instructions
     
     **MAKE SURE THIS SCRIPT RUNS PROPERLY!** On some operating systems, overzealous antivirus setups, or filepaths with particular characters in them it may fail. If the file outputs "Finished, Press any key to continue" but does not list any files it deleted, it *is not working*, and if it does not work it *will* crash your game. You can try to resolve this by moving your Override folder to a different location (I recommend a subfolder in your Documents or Downloads directories), putting the .bat file there and running it through that directory, but if that doesn't work you will need to manually go through and delete the duplicates from the link above.
 
-    **For Linux/Mac:** Download the script from the linked GitHub page. For Mac, it can be run with the "zsh" command. The script does assume you're using the default installation path for the Steam version; if you aren't, you just need to change the GAMEDIR variable at the top of the script to point to your game folder (NOT your override folder) before you run it. You may have to run the script twice, if a given TPC file has BOTH a matching TGA file and a matching DDS file.
+    **For Linux/Mac:** Download the script from the linked GitHub page. For Mac, it can be run with the "zsh" command. The script assumes you're using the default Linux Steam installation path for the Steam version; if you aren't, or if you're on Mac, you just need to change the GAMEDIR variable at the top of the script to point to the folder containing your override (NOT the override folder itself) before you run it. You may have to run the script twice, if a given TPC file has BOTH a matching TGA file and a matching DDS file.
 :::
 
 ### Ultimate Character Overhaul Patches
