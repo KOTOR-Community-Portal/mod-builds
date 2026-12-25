@@ -2314,7 +2314,7 @@ Installation Instructions
 
 **Non-English Functionality:** YES
 
-**Installation Method:** TSLPatcher Mod
+**Installation Method:** HoloPatcher Mod
 
 :::note
 Installation Instructions
